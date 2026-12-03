@@ -2,6 +2,8 @@
 
 Small, security-focused Nostr Wallet Connect client for TypeScript.
 
+**Needs:** Node.js 22+, Deno, Bun or a browser. Nostr relays, and a Nostr Wallet Connect URI from an existing Lightning wallet service reachable over relays. No other account.
+
 **[Live demo and documentation](https://nwc-kit.forgesworn.dev)**: the
 demo runs this library in the browser against a wallet that lives in the page,
 so you can make that wallet forge a signature, replay an old response or confuse
